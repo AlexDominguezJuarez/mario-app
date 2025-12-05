@@ -1,0 +1,123 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tipografía y fondo */
+body {
+    font-family: 'Press Start 2P', cursive, Arial, sans-serif;
+    background: linear-gradient(135deg, #ffcccc, #ffe6cc);
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+    background: #e52d27;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 2rem;
+    text-shadow: 2px 2px #000;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+input {
+    padding: 12px 15px;
+    width: 60%;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ffdd33;
+    transform: scale(1.05);
+}
+
+/* Resultados */
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjetas */
+.character-card {
+    background: linear-gradient(to bottom, #fff, #ffe);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.character-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.character-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 3px solid #e52d27;
+}
+
+.character-card h3 {
+    margin: 10px 0 5px;
+    color: #e52d27;
+    font-size: 1rem;
+    text-shadow: 1px 1px #fff;
+}
+
+.character-card p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #e52d27;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
